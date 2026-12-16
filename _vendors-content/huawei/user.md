@@ -1,4 +1,4 @@
----
+---adb shell /data/app/~~N-230gjbBdPdWAreTqaIkg==/moe.shizuku.privileged.api-4X3-hgFr6YW4-e758y0G3w==/lib/arm64/libshizuku.so
 manufacturer:
     - huawei
 
